@@ -1,10 +1,10 @@
-# 🚀 Project Implementation Report: Binance Futures Testnet Trading Bot
+# Project Implementation Report: Binance Futures Testnet Trading Bot
 
 This document outlines everything that has been successfully developed, implemented, and tested in the scope of the Binance Futures Testnet Trading Bot assignment.
 
 ---
 
-## 1. 🏗️ Code Architecture & Core Mechanics
+## 1.Code Architecture & Core Mechanics
 
 The project has been structured into a highly modular, clean architecture separated into distinct layers to isolate API communication, domain logic, and the user interface.
 
@@ -27,7 +27,7 @@ The project has been structured into a highly modular, clean architecture separa
 
 ---
 
-## 2. 💻 Command Line Interface (CLI)
+## 2. Command Line Interface (CLI)
 The interface was built cleanly using `Typer` paired with full terminal visuals provided by `Rich`.
 
 ### Standard Operations
@@ -45,7 +45,7 @@ The interface was built cleanly using `Typer` paired with full terminal visuals 
 
 ---
 
-## 3. 📝 Advanced Logging & Diagnostics
+## 3. Advanced Logging & Diagnostics
 Constructed a dual-channel logging sink in `bot/logging_config.py`.
 
 - **Rotating File Handler (`logs/trading_bot.log`)**:
@@ -58,7 +58,7 @@ Constructed a dual-channel logging sink in `bot/logging_config.py`.
 
 ---
 
-## 4. 🛡️ Fault Tolerance & Error Handling
+## 4. Fault Tolerance & Error Handling
 We systematically mapped and covered various edge cases during testing:
 
 - **Missing Prices:** Fails explicitly with an instruction panel if a `LIMIT` order is sent without a price.
@@ -68,7 +68,7 @@ We systematically mapped and covered various edge cases during testing:
 
 ---
 
-## 5. ✅ Code Quality, Typing, & Style
+## 5. Code Quality, Typing, & Style
 Carried out a full codebase linting and documentation audit:
 - All logic loops actively strictly enforce comprehensive `typing` definitions mapping precisely expected types (e.g., migrating standard `dict` to `dict[str, Any]`, unpacking Optional `NoReturn` dependencies).
 - Generated explicit `Args` and `Returns` Python docstrings across generic internal utilities, wrappers, and standard business logic.
@@ -76,7 +76,7 @@ Carried out a full codebase linting and documentation audit:
 
 ---
 
-## 6. 🧪 E2E Test Verification
+## 6. E2E Test Verification
 Local testing of the system passed cleanly across the board:
 
 | Test Suite Scenario | Status | Verified Behaviour |
