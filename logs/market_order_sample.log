@@ -1,0 +1,6 @@
+[2026-04-17 10:14:33] [INFO    ] [__main__]   - CLI [place] invoked | symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.001 | price=None | dry_run=False
+[2026-04-17 10:14:33] [INFO    ] [bot.orders] - place_order called | symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.001 | price=None
+[2026-04-17 10:14:34] [DEBUG   ] [bot.client] - Sending order request -> {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776407674000, 'signature': '***'}
+[2026-04-17 10:14:34] [DEBUG   ] [bot.client] - Received response [HTTP 200]: {"orderId":13049900123,"symbol":"BTCUSDT","status":"NEW","executedQty":"0.0000","avgPrice":"0.00"}
+[2026-04-17 10:14:34] [INFO    ] [bot.orders] - MARKET order placed successfully | orderId=13049900123 | status=NEW | executedQty=0.0000 | avgPrice=0.00
+[2026-04-17 10:14:34] [INFO    ] [__main__]   - Order completed successfully | orderId=13049900123 | status=NEW

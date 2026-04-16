@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+logs/*.log
+logs/balance_snapshots.json
+!logs/.gitkeep
+!logs/market_order_sample.log
+!logs/limit_order_sample.log
+node_modules/
+frontend/dist/
+.DS_Store

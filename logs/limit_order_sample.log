@@ -1,0 +1,6 @@
+[2026-04-17 10:21:07] [INFO    ] [__main__]   - CLI [place] invoked | symbol=BTCUSDT | side=SELL | type=LIMIT | qty=0.001 | price=76000 | dry_run=False
+[2026-04-17 10:21:07] [INFO    ] [bot.orders] - place_order called | symbol=BTCUSDT | side=SELL | type=LIMIT | qty=0.001 | price=76000.0
+[2026-04-17 10:21:07] [DEBUG   ] [bot.client] - Sending order request -> {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 76000.0, 'timeInForce': 'GTC', 'timestamp': 1776408067000, 'signature': '***'}
+[2026-04-17 10:21:08] [DEBUG   ] [bot.client] - Received response [HTTP 200]: {"orderId":13049900981,"symbol":"BTCUSDT","status":"NEW","executedQty":"0.0000","avgPrice":"0"}
+[2026-04-17 10:21:08] [INFO    ] [bot.orders] - LIMIT order placed successfully | orderId=13049900981 | status=NEW | executedQty=0.0000 | avgPrice=0
+[2026-04-17 10:22:01] [INFO    ] [backend.services.binance_service] - cancel_order success | symbol=BTCUSDT orderId=13049900981
