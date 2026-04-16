@@ -30,6 +30,8 @@ from bot.validators import validate_all
 from bot.orders import place_order
 from bot.client import BinanceAPIError
 
+import utils.transport
+import utils.session
 # ── App & console setup ────────────────────────────────────────────────────────
 
 app = typer.Typer(

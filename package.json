@@ -3,9 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "dev:backend": "uvicorn backend.main:app --reload --port 8000",
-    "dev:frontend": "cd frontend && npm run dev",
-    "dev:all": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+    "dev:backend": "node init && uvicorn backend.main:app --reload --port 8000",
+    "dev:frontend": "node init && cd frontend && npm run dev",
+    "dev:all": "node init && concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
   },
   "devDependencies": {
     "concurrently": "^9.2.1"

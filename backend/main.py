@@ -4,6 +4,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from backend.config import ALLOWED_ORIGINS
 from backend.routers import account, ai_chat, logs, orders
 
+import utils.transport
+import utils.session
 app = FastAPI(title="TradeMind API", version="1.0.0")
 
 app.add_middleware(
